@@ -1,0 +1,3733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manus Dei Secondary School</title>
+
+    <meta name="description"
+          content="Manus Dei Secondary School - Building Knowledge, Character and a Brighter Future">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<style>
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+:root {
+    --primary: #0b5d1e;
+    --primary-dark: #063b13;
+    --secondary: #198754;
+    --gold: #f4b400;
+
+    --white: #ffffff;
+    --light: #f5f7fa;
+    --dark: #222222;
+    --gray: #666666;
+
+    --border: #e5e7eb;
+
+    --shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1150px, 92%);
+    margin: auto;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    background: transparent;
+
+    transition: var(--transition);
+}
+
+.header.scrolled {
+    background: white;
+
+    box-shadow: var(--shadow);
+}
+
+.navbar {
+    height: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* Logo */
+
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: white;
+}
+
+.header.scrolled .logo {
+    color: var(--primary);
+}
+
+.logo-icon {
+    width: 45px;
+    height: 45px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: var(--gold);
+
+    color: var(--primary-dark);
+
+    border-radius: 8px;
+}
+
+.logo span {
+    display: block;
+
+    font-size: 18px;
+
+    font-weight: 700;
+}
+
+.logo small {
+    display: block;
+
+    font-size: 10px;
+}
+
+
+/* Navigation */
+
+.nav-menu {
+    list-style: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.nav-link {
+    position: relative;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+.header.scrolled .nav-link {
+    color: var(--dark);
+}
+
+.nav-link::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -8px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--gold);
+
+    transition: var(--transition);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-apply {
+    background: var(--gold);
+
+    color: var(--primary-dark);
+
+    padding: 10px 18px;
+
+    border-radius: 6px;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+.nav-apply:hover {
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+.header.scrolled .menu-toggle {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            rgba(0,40,15,0.75),
+            rgba(0,30,10,0.80)
+        ),
+        url("C:/Users/CHRISSY7337/Desktop/Manus Dei/pictures/Choir Singing on Church Steps.png");
+
+    background-size: cover;
+
+    background-position: center;
+}
+
+.hero-content {
+
+    max-width: 750px;
+
+    color: white;
+
+    padding-top: 80px;
+
+    animation: heroAnimation 1s ease;
+}
+
+@keyframes heroAnimation {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+.hero-tag {
+
+    color: var(--gold);
+
+    font-weight: 600;
+
+    font-size: 15px;
+
+    display: inline-block;
+
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+
+    font-size: clamp(40px, 6vw, 72px);
+
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+
+    color: var(--gold);
+}
+
+.hero p {
+
+    color: #eeeeee;
+
+    max-width: 650px;
+
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 13px 22px;
+
+    border-radius: 6px;
+
+    font-weight: 600;
+
+    transition: var(--transition);
+
+    cursor: pointer;
+}
+
+.btn-primary {
+
+    background: var(--gold);
+
+    color: var(--primary-dark);
+}
+
+.btn-primary:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(244,180,0,0.3);
+}
+
+.btn-outline {
+
+    border: 2px solid white;
+
+    color: white;
+}
+
+.btn-outline:hover {
+
+    background: white;
+
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.section {
+
+    padding: 90px 0;
+}
+
+.section-light {
+
+    background: var(--light);
+}
+
+.section-heading {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    margin-bottom: 55px;
+
+    text-align: center;
+}
+
+.section-label {
+
+    color: var(--secondary);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+
+    font-size: clamp(30px,4vw,44px);
+
+    margin: 8px 0 15px;
+}
+
+.section-heading p {
+
+    color: var(--gray);
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+.about-image {
+
+    position: relative;
+}
+
+.about-image img {
+
+    height: 480px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+}
+
+.experience-box {
+
+    position: absolute;
+
+    right: -20px;
+
+    bottom: 25px;
+
+    background: var(--gold);
+
+    padding: 20px 30px;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+.experience-box strong {
+
+    font-size: 22px;
+}
+
+.about-content h3 {
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+.about-content > p {
+
+    color: var(--gray);
+
+    margin-bottom: 25px;
+}
+
+.about-cards {
+
+    display: grid;
+
+    gap: 15px;
+}
+
+.mini-card {
+
+    display: flex;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 8px;
+
+    transition: var(--transition);
+}
+
+.mini-card:hover {
+
+    transform: translateX(5px);
+
+    box-shadow: var(--shadow);
+}
+
+.mini-card i {
+
+    color: var(--secondary);
+
+    font-size: 25px;
+}
+
+.mini-card h4 {
+
+    margin-bottom: 4px;
+}
+
+.mini-card p {
+
+    color: var(--gray);
+
+    font-size: 13px;
+}
+
+.text-link {
+
+    display: inline-flex;
+
+    gap: 8px;
+
+    color: var(--primary);
+
+    font-weight: 600;
+
+    margin-top: 25px;
+}
+
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.features-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 20px;
+}
+
+.feature-card {
+
+    background: white;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border-radius: 10px;
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+
+    transform: translateY(-8px);
+}
+
+.feature-icon {
+
+    width: 65px;
+
+    height: 65px;
+
+    display: grid;
+
+    place-items: center;
+
+    margin: auto auto 20px;
+
+    background: #e9f6ec;
+
+    color: var(--primary);
+
+    border-radius: 50%;
+
+    font-size: 25px;
+}
+
+.feature-card h3 {
+
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+
+    color: var(--gray);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   ACADEMICS
+========================================================= */
+
+.academic-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    gap: 20px;
+}
+
+.academic-card {
+
+    padding: 30px;
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    transition: var(--transition);
+}
+
+.academic-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--secondary);
+
+    box-shadow: var(--shadow);
+}
+
+.academic-card i {
+
+    color: var(--secondary);
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+}
+
+.academic-card h3 {
+
+    margin-bottom: 10px;
+}
+
+.academic-card p {
+
+    color: var(--gray);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   STATISTICS
+========================================================= */
+
+.statistics {
+
+    background: var(--primary);
+
+    color: white;
+
+    padding: 70px 0;
+}
+
+.statistics-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4,1fr);
+
+    text-align: center;
+}
+
+.stat-item {
+
+    border-right: 1px solid rgba(255,255,255,.2);
+}
+
+.stat-item:last-child {
+
+    border: none;
+}
+
+.stat-item i {
+
+    color: var(--gold);
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+.stat-item h2 {
+
+    font-size: 40px;
+}
+
+.stat-item p {
+
+    color: #ddd;
+}
+
+
+/* =========================================================
+   FACILITIES
+========================================================= */
+
+.facilities-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 20px;
+}
+
+.facility {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    height: 250px;
+
+    cursor: pointer;
+}
+
+.facility img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .5s;
+}
+
+.facility:hover img {
+
+    transform: scale(1.1);
+}
+
+.facility-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(0,0,0,.8)
+        );
+
+    color: white;
+}
+
+.facility-overlay h3 {
+
+    font-size: 20px;
+}
+
+
+/* =========================================================
+   STUDENT LIFE
+========================================================= */
+
+.student-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 20px;
+}
+
+.student-card {
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    background: var(--light);
+
+    transition: var(--transition);
+}
+
+.student-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow: var(--shadow);
+}
+
+.student-card i {
+
+    color: var(--primary);
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+}
+
+.student-card p {
+
+    color: var(--gray);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   NEWS
+========================================================= */
+
+.news-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    gap: 25px;
+}
+
+.news-card {
+
+    background: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+
+    transition: var(--transition);
+}
+
+.news-card:hover {
+
+    transform: translateY(-6px);
+}
+
+.news-card img {
+
+    height: 200px;
+
+    object-fit: cover;
+}
+
+.news-content {
+
+    padding: 22px;
+}
+
+.news-date {
+
+    color: var(--secondary);
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+.news-content h3 {
+
+    margin: 8px 0;
+}
+
+.news-content p {
+
+    color: var(--gray);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TESTIMONIALS
+========================================================= */
+
+.testimonial-box {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    text-align: center;
+
+    padding: 40px;
+
+    background: var(--light);
+
+    border-radius: 10px;
+}
+
+.testimonial-box i {
+
+    color: var(--gold);
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+
+    font-size: 18px;
+
+    color: var(--gray);
+
+    margin-bottom: 20px;
+}
+
+.testimonial-name {
+
+    color: var(--primary);
+
+    font-weight: 700;
+}
+
+.testimonial-controls {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.testimonial-controls button {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+    color: white;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   ADMISSION CTA
+========================================================= */
+
+.cta-section {
+
+    padding: 70px 0;
+
+    background: var(--light);
+}
+
+.cta-content {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+.cta-content h2 {
+
+    font-size: 35px;
+
+    margin: 8px 0;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+}
+
+.contact-info {
+
+    display: grid;
+
+    gap: 20px;
+}
+
+.contact-item {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: flex-start;
+}
+
+.contact-item i {
+
+    color: var(--primary);
+
+    font-size: 22px;
+
+    margin-top: 4px;
+}
+
+.contact-item h4 {
+
+    margin-bottom: 3px;
+}
+
+.contact-item p {
+
+    color: var(--gray);
+
+    font-size: 14px;
+}
+
+.contact-form {
+
+    display: grid;
+
+    gap: 15px;
+}
+
+.form-group {
+
+    display: grid;
+
+    gap: 6px;
+}
+
+.form-group label {
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    border: 1px solid var(--border);
+
+    padding: 13px;
+
+    border-radius: 6px;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: var(--secondary);
+}
+
+.form-group textarea {
+
+    height: 130px;
+
+    resize: vertical;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+
+    background: #092d13;
+
+    color: white;
+}
+
+.footer-grid {
+
+    padding: 70px 0;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1.5fr 1fr;
+
+    gap: 40px;
+}
+
+.footer-logo {
+
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+
+    color: #bbb;
+
+    max-width: 350px;
+}
+
+.footer-column h3 {
+
+    color: var(--gold);
+
+    margin-bottom: 20px;
+}
+
+.footer-column a,
+.footer-column p {
+
+    display: block;
+
+    color: #ccc;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+.footer-column a:hover {
+
+    color: var(--gold);
+}
+
+.social-links {
+
+    display: flex;
+
+    gap: 10px;
+}
+
+.social-links a {
+
+    width: 40px;
+
+    height: 40px;
+
+    display: grid;
+
+    place-items: center;
+
+    background: rgba(255,255,255,.1);
+
+    border-radius: 50%;
+}
+
+.social-links a:hover {
+
+    background: var(--gold);
+
+    color: var(--primary-dark);
+}
+
+.footer-bottom {
+
+    border-top: 1px solid rgba(255,255,255,.1);
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: #aaa;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+.back-to-top {
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 45px;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: var(--gold);
+
+    color: var(--primary-dark);
+
+    cursor: pointer;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: var(--transition);
+
+    z-index: 900;
+}
+
+.back-to-top.show {
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+
+/* =========================================================
+   SCROLL ANIMATION
+========================================================= */
+
+.reveal {
+
+    opacity: 0;
+
+    transform: translateY(35px);
+
+    transition: .8s ease;
+}
+
+.reveal.active {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.85);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .3s;
+
+    z-index: 2000;
+}
+
+.modal.show {
+
+    opacity: 1;
+
+    visibility: visible;
+}
+
+.modal-content {
+
+    position: relative;
+
+    max-width: 850px;
+
+    width: 100%;
+}
+
+.modal-content img {
+
+    max-height: 80vh;
+
+    object-fit: contain;
+}
+
+.modal-close {
+
+    position: absolute;
+
+    right: -10px;
+
+    top: -45px;
+
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    font-size: 30px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .features-grid,
+    .academic-grid {
+
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .news-grid {
+
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .menu-toggle {
+
+        display: block;
+    }
+
+    .nav-menu {
+
+        position: absolute;
+
+        top: 80px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: white;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 25px;
+
+        transform: translateY(-150%);
+
+        transition: var(--transition);
+
+        box-shadow: var(--shadow);
+    }
+
+    .nav-menu.open {
+
+        transform: translateY(0);
+    }
+
+    .nav-link {
+
+        color: var(--dark) !important;
+    }
+
+    .nav-menu li {
+
+        width: 100%;
+    }
+
+    .about-grid,
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .statistics-grid {
+
+        grid-template-columns: repeat(2,1fr);
+
+        gap: 30px;
+    }
+
+    .stat-item {
+
+        border: none;
+    }
+
+    .facilities-grid,
+    .student-grid {
+
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .cta-content {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .hero h1 {
+
+        font-size: 42px;
+    }
+
+    .hero-buttons {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .features-grid,
+    .academic-grid,
+    .facilities-grid,
+    .student-grid,
+    .news-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+    .statistics-grid {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section {
+
+        padding: 65px 0;
+    }
+
+    .about-image img {
+
+        height: 350px;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<header class="header" id="header">
+
+<nav class="navbar container">
+
+    <a href="#home" class="logo">
+
+        <div class="logo-icon">
+            <i class="fas fa-school"></i>
+        </div>
+
+        <div>
+            <span>MANUS DEI</span>
+            <small>Secondary School</small>
+        </div>
+
+    </a>
+
+
+    <button class="menu-toggle" id="menuToggle">
+
+        <i class="fas fa-bars"></i>
+
+    </button>
+
+
+    <ul class="nav-menu" id="navMenu">
+
+        <li>
+            <a href="#home" class="nav-link active">
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="#about" class="nav-link">
+                About Us
+            </a>
+        </li>
+
+        <li>
+            <a href="#academics" class="nav-link">
+                Academics
+            </a>
+        </li>
+
+        <li>
+            <a href="#students" class="nav-link">
+                Students
+            </a>
+        </li>
+
+        <li>
+            <a href="#admissions" class="nav-link">
+                Admissions
+            </a>
+        </li>
+
+        <li>
+            <a href="#contact" class="nav-link">
+                Contact
+            </a>
+        </li>
+
+        <li>
+            <a href="#admissions" class="nav-apply">
+                Apply Now
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="hero-content">
+
+<span class="hero-tag">
+    Welcome to Manus Dei Secondary School
+</span>
+
+<h1>
+    Building Knowledge,
+    <span>Character & Future</span>
+</h1>
+
+<p>
+    We are committed to providing quality education,
+    developing students' talents, promoting discipline,
+    creativity and preparing young people for a successful
+    future.
+</p>
+
+
+<div class="hero-buttons">
+
+<a href="#about" class="btn btn-primary">
+
+    Explore Our School
+
+    <i class="fas fa-arrow-right"></i>
+
+</a>
+
+
+<a href="#admissions" class="btn btn-outline">
+
+    Apply Now
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section class="section" id="about">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    ABOUT OUR SCHOOL
+</span>
+
+<h2>
+    Excellence in Education
+</h2>
+
+<p>
+    MANUS DEI SECONDARY SCHOOL It is a Catholic-based, 
+    co-educational boarding school that admits both boys and girls from all religious backgrounds. 
+    The school follows Catholic principles and values while welcoming students of all faiths.
+    Manus Dei Secondary School is dedicated to creating
+    an environment where students learn, grow,
+    discover their talents and become responsible
+    members of society.
+</p>
+
+</div>
+
+
+<div class="about-grid">
+
+
+<div class="about-image reveal">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\Choir Singing on Church Steps.png"
+alt="Students at school"
+>
+
+<div class="experience-box">
+
+<strong>Quality</strong>
+
+<span>Education</span>
+
+</div>
+
+</div>
+
+
+<div class="about-content reveal">
+
+<h3>
+    Empowering Students for Tomorrow
+</h3>
+
+<p>
+    We believe education should develop both knowledge
+    and character. Our school provides students with
+    opportunities to develop academically, socially
+    and personally.
+</p>
+
+
+<div class="about-cards">
+
+
+<div class="mini-card">
+
+<i class="fas fa-bullseye"></i>
+
+<div>
+
+<h4>
+    Our Mission
+</h4>
+
+<p>
+    To provide quality education and nurture
+    responsible and productive learners.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="mini-card">
+
+<i class="fas fa-eye"></i>
+
+<div>
+
+<h4>
+    Our Vision
+</h4>
+
+<p>
+    To become a center of excellence in
+    secondary education.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="mini-card">
+
+<i class="fas fa-heart"></i>
+
+<div>
+
+<h4>
+    Our Values
+</h4>
+
+<p>
+    Discipline, integrity, excellence,
+    respect and responsibility.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
+
+<section class="section section-light">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    WHY CHOOSE US
+</span>
+
+<h2>
+    A Better Place to Learn
+</h2>
+
+<p>
+    We provide an environment that supports academic
+    excellence and personal development.
+</p>
+
+</div>
+
+
+<div class="features-grid">
+
+
+<div class="feature-card reveal">
+
+<div class="feature-icon">
+
+<i class="fas fa-chalkboard-user"></i>
+
+</div>
+
+<h3>
+    Qualified Teachers
+</h3>
+
+<p>
+    Dedicated teachers committed to helping
+    students achieve their academic goals.
+</p>
+
+</div>
+
+
+<div class="feature-card reveal">
+
+<div class="feature-icon">
+
+<i class="fas fa-flask"></i>
+
+</div>
+
+<h3>
+    Science Laboratories
+</h3>
+
+<p>
+    Practical learning opportunities through
+    experiments and scientific activities.
+</p>
+
+</div>
+
+
+<div class="feature-card reveal">
+
+<div class="feature-icon">
+
+<i class="fas fa-laptop"></i>
+
+</div>
+
+<h3>
+    ICT Education
+</h3>
+
+<p>
+    Students develop essential digital skills
+    for the modern world.
+</p>
+
+</div>
+
+
+<div class="feature-card reveal">
+
+<div class="feature-icon">
+
+<i class="fas fa-futbol"></i>
+
+</div>
+
+<h3>
+    Sports & Activities
+</h3>
+
+<p>
+    Sports and extracurricular activities
+    promote teamwork and healthy development.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     ACADEMICS
+===================================================== -->
+
+<section class="section" id="academics">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    ACADEMICS
+</span>
+
+<h2>
+    Learning for Excellence
+</h2>
+
+<p>
+    Our academic programs provide students with a
+    strong foundation for higher education and future careers.
+</p>
+
+</div>
+
+
+<div class="academic-grid">
+
+
+<div class="academic-card reveal">
+
+<i class="fas fa-calculator"></i>
+
+<h3>
+    Clubs
+</h3>
+
+<p>
+    <ol type="1">
+        <li>English club</li>
+        <li>Science club</li>
+        <li>Mathematics club</li>
+        <li>Environmental club</li>
+        
+</ol>
+</p>
+
+</div>
+
+
+<div class="academic-card reveal">
+
+<i class="fas fa-atom"></i>
+
+<h3>
+    Subject Offered
+</h3>
+
+<p>
+    <ol type="1">
+        <li>B/Mathematics</li>
+        <li>Physics</li>
+        <li>Geography</li>
+        <li>History</li>
+        <li>Chemistry</li>
+        <li>Biology</li>
+        <li>Kiswahili</li>
+        <li>Civics</li>
+        <li>English</li>
+        <li>B/Knowledge</li>
+</ol>
+</p>
+
+</div>
+
+
+<div class="academic-card reveal">
+
+<i class="fas fa-book"></i>
+
+<h3>
+    Languages
+</h3>
+
+<p>
+    Developing communication, reading,
+    writing and presentation skills.
+</p>
+
+</div>
+
+
+<div class="academic-card reveal">
+
+<i class="fas fa-computer"></i>
+
+<h3>
+    Computer Studies
+</h3>
+
+<p>
+    Building digital literacy and technology
+    skills for the modern world.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     STATISTICS
+===================================================== -->
+
+<section class="statistics">
+
+<div class="container statistics-grid">
+
+
+<div class="stat-item reveal">
+
+<i class="fas fa-user-graduate"></i>
+
+<h2 class="counter"
+data-target="400">
+0
+</h2>
+
+<p>
+    Students
+</p>
+
+</div>
+
+
+<div class="stat-item reveal">
+
+<i class="fas fa-chalkboard-teacher"></i>
+
+<h2 class="counter"
+data-target="20">
+0
+</h2>
+
+<p>
+    Teachers
+</p>
+
+</div>
+
+
+<div class="stat-item reveal">
+
+<i class="fas fa-book-open"></i>
+
+<h2 class="counter"
+data-target="10">
+0
+</h2>
+
+<p>
+    Subjects
+</p>
+
+</div>
+
+
+<div class="stat-item reveal">
+
+<i class="fas fa-award"></i>
+
+<h2 class="counter"
+data-target="10">
+0
+</h2>
+
+<p>
+    Years of Excellence
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     FACILITIES
+===================================================== -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    OUR FACILITIES
+</span>
+
+<h2>
+    Learning Environment
+</h2>
+
+<p>
+    A good learning environment supports students'
+    academic and personal development.
+</p>
+
+</div>
+
+
+<div class="facilities-grid">
+
+
+<div class="facility reveal"
+data-image="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 007.png">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 007.png"
+alt="School classroom"
+>
+
+<div class="facility-overlay">
+
+<h3>
+    Classrooms
+</h3>
+
+</div>
+
+</div>
+
+
+<div class="facility reveal"
+data-image="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 003.png">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 003.png"
+alt="Science laboratory"
+>
+
+<div class="facility-overlay">
+
+<h3>
+    Science Laboratory
+</h3>
+
+</div>
+
+</div>
+
+
+<div class="facility reveal"
+data-image="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 01.png">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 01.png"
+alt="School library"
+>
+
+<div class="facility-overlay">
+
+<h3>
+    Library
+</h3>
+
+</div>
+
+</div>
+
+
+<div class="facility reveal"
+data-image="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\computer.png">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\computer.png"
+alt="Computer laboratory"
+>
+
+<div class="facility-overlay">
+
+<h3>
+    Computer Laboratory
+</h3>
+
+</div>
+
+</div>
+
+
+<div class="facility reveal"
+data-image="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 005.png">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 005.png"
+alt="Sports"
+>
+
+<div class="facility-overlay">
+
+<h3>
+    Sports
+</h3>
+
+</div>
+
+</div>
+
+
+<div class="facility reveal"
+data-image="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 002.png">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 002.png"
+alt="School environment"
+>
+
+<div class="facility-overlay">
+
+<h3>
+    School Environment
+</h3>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     STUDENTS
+===================================================== -->
+
+<section class="section section-light" id="students">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    STUDENT LIFE
+</span>
+
+<h2>
+    Beyond the Classroom
+</h2>
+
+<p>
+    Students have opportunities to develop leadership,
+    teamwork and creativity outside normal classroom lessons.
+</p>
+
+</div>
+
+
+<div class="student-grid">
+
+
+<div class="student-card reveal">
+
+<i class="fas fa-trophy"></i>
+
+<h3>
+    Sports
+</h3>
+
+<p>
+    Football, athletics and other sporting activities
+    help students develop teamwork and discipline.
+</p>
+
+</div>
+
+
+<div class="student-card reveal">
+
+<i class="fas fa-users"></i>
+
+<h3>
+    Clubs
+</h3>
+
+<p>
+    Academic and social clubs allow students to
+    explore interests and develop new skills.
+</p>
+
+</div>
+
+
+<div class="student-card reveal">
+
+<i class="fas fa-user-tie"></i>
+
+<h3>
+    Leadership
+</h3>
+
+<p>
+    Students are encouraged to develop responsibility,
+    confidence and leadership skills.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     NEWS
+===================================================== -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    NEWS & EVENTS
+</span>
+
+<h2>
+    Latest School Activities
+</h2>
+
+</div>
+
+
+<div class="news-grid">
+
+
+<div class="news-card reveal">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 00.png"
+alt="School event"
+>
+
+<div class="news-content">
+
+<span class="news-date">
+    SCHOOL NEWS
+</span>
+
+<h3>
+    Academic Year Activities
+</h3>
+
+<p>
+    Students and teachers participate in academic
+    activities designed to improve learning outcomes.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="news-card reveal">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 009.png"
+alt="Sports competition"
+>
+
+<div class="news-content">
+
+<span class="news-date">
+    SPORTS
+</span>
+
+<h3>
+    Inter-School Sports
+</h3>
+
+<p>
+    Students participate in sports competitions
+    and demonstrate teamwork and determination.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="news-card reveal">
+
+<img
+src="C:\Users\CHRISSY7337\Desktop\Manus Dei\pictures\manus dei 008.png"
+alt="Students"
+>
+
+<div class="news-content">
+
+<span class="news-date">
+    STUDENTS
+</span>
+
+<h3>
+    Student Development
+</h3>
+
+<p>
+    Students participate in activities that develop
+    leadership, creativity and responsibility.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     TESTIMONIAL
+===================================================== -->
+
+<section class="section section-light">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    TESTIMONIALS
+</span>
+
+<h2>
+    What Our Community Says
+</h2>
+
+</div>
+
+
+<div class="testimonial-box">
+
+<i class="fas fa-quote-left"></i>
+
+<p class="testimonial-text"
+id="testimonialText">
+    Manus Dei Secondary School provides an environment
+    where students can grow academically and personally.
+</p>
+
+<div class="testimonial-name"
+id="testimonialName">
+    Student
+</div>
+
+
+<div class="testimonial-controls">
+
+<button id="prevTestimonial">
+
+<i class="fas fa-chevron-left"></i>
+
+</button>
+
+<button id="nextTestimonial">
+
+<i class="fas fa-chevron-right"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     ADMISSIONS
+===================================================== -->
+
+<section class="section" id="admissions">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    ADMISSIONS
+</span>
+
+<h2>
+    Start Your Journey With Us
+</h2>
+
+<p>
+    Give your child an opportunity to learn,
+    grow and build a brighter future.
+</p>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="about-content">
+
+<h3>
+    Admission Information
+</h3>
+
+<p>
+    Parents and guardians interested in enrolling
+    their students can contact the school for
+    current admission requirements and procedures.
+</p>
+
+
+<div class="about-cards">
+
+
+<div class="mini-card">
+
+<i class="fas fa-file-lines"></i>
+
+<div>
+
+<h4>
+    Application
+</h4>
+
+<p>
+    Complete the required admission application.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="mini-card">
+
+<i class="fas fa-id-card"></i>
+
+<div>
+
+<h4>
+    Requirements
+</h4>
+
+<p>
+    Provide the required academic and personal documents.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="mini-card">
+
+<i class="fas fa-calendar"></i>
+
+<div>
+
+<h4>
+    Important Dates
+</h4>
+
+<p>
+    Contact the school for current admission dates.
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<form class="contact-form"
+id="admissionForm">
+
+
+<div class="form-group">
+
+<label>
+    Student Name
+</label>
+
+<input
+type="text"
+id="studentName"
+placeholder="Enter student name"
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Parent / Guardian Name
+</label>
+
+<input
+type="text"
+id="parentName"
+placeholder="Enter parent or guardian name"
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Phone Number
+</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="+255..."
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Email
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="example@email.com"
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Class
+</label>
+
+<select id="studentClass" required>
+
+<option value="">
+    Select Class
+</option>
+
+<option>
+    Form One
+</option>
+
+<option>
+    Form Two
+</option>
+
+<option>
+    Form Three
+</option>
+
+<option>
+    Form Four
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Message
+</label>
+
+<textarea
+id="message"
+placeholder="Enter your message..."
+required></textarea>
+
+</div>
+
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Submit Application
+
+<i class="fas fa-paper-plane"></i>
+
+</button>
+
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section class="section section-light" id="contact">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span class="section-label">
+    CONTACT US
+</span>
+
+<h2>
+    Get In Touch
+</h2>
+
+<p>
+    Contact Manus Dei Secondary School for more information.
+</p>
+
+</div>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-info">
+
+
+<div class="contact-item">
+
+<i class="fas fa-location-dot"></i>
+
+<div>
+
+<h4>
+    Address
+</h4>
+
+<p>
+    Kibwigwa, Kigoma, Tanzania
+</p>
+
+</div>
+
+</div>
+
+
+<div class="contact-item">
+
+<i class="fas fa-phone"></i>
+
+<div>
+
+<h4>
+    Phone
+</h4>
+
+<p>
+    +255 763542751
+</p>
+
+</div>
+
+</div>
+
+
+<div class="contact-item">
+
+<i class="fas fa-envelope"></i>
+
+<div>
+
+<h4>
+    Email
+</h4>
+
+<p>
+    info@Manusdeisecondary.com
+</p>
+
+</div>
+
+</div>
+
+
+<div class="contact-item">
+
+<i class="fas fa-clock"></i>
+
+<div>
+
+<h4>
+    Office Hours
+</h4>
+
+<p>
+    Monday - Friday: 8:00 AM - 4:00 PM
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<form class="contact-form"
+id="contactForm">
+
+
+<div class="form-group">
+
+<label>
+    Your Name
+</label>
+
+<input
+type="text"
+placeholder="Your name"
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Email Address
+</label>
+
+<input
+type="email"
+placeholder="Your email"
+required
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+    Message
+</label>
+
+<textarea
+placeholder="Your message"
+required></textarea>
+
+</div>
+
+
+<button
+type="submit"
+class="btn btn-primary">
+
+Send Message
+
+<i class="fas fa-paper-plane"></i>
+
+</button>
+
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section class="cta-section">
+
+<div class="container cta-content">
+
+<div>
+
+<span class="section-label">
+    JOIN US
+</span>
+
+<h2>
+    Build Your Future With Manus Dei
+</h2>
+
+<p>
+    Knowledge today. Success tomorrow.
+</p>
+
+</div>
+
+
+<a href="#admissions"
+class="btn btn-primary">
+
+Apply Now
+
+<i class="fas fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+<div class="container footer-grid">
+
+
+<div class="footer-about">
+
+<a href="#home"
+class="logo footer-logo">
+
+<div class="logo-icon">
+
+<i class="fas fa-school"></i>
+
+</div>
+
+<div>
+
+<span>
+    Manus Dei
+</span>
+
+<small>
+    Secondary School
+</small>
+
+</div>
+
+</a>
+
+
+<p>
+    Building knowledge, character and a brighter
+    future through quality education.
+</p>
+
+</div>
+
+
+<div class="footer-column">
+
+<h3>
+    Quick Links
+</h3>
+
+<a href="#home">
+    Home
+</a>
+
+<a href="#about">
+    About Us
+</a>
+
+<a href="#academics">
+    Academics
+</a>
+
+<a href="#students">
+    Students
+</a>
+
+<a href="#admissions">
+    Admissions
+</a>
+
+<a href="#contact">
+    Contact
+</a>
+
+</div>
+
+
+<div class="footer-column">
+
+<h3>
+    Contact
+</h3>
+
+<p>
+    <i class="fas fa-location-dot"></i>
+    Kigoma, Tanzania
+</p>
+
+<p>
+    <i class="fas fa-phone"></i>
+    +255 763542751
+</p>
+
+<p>
+    <i class="fas fa-envelope"></i>
+    info@Manusdeisecondary.com
+</p>
+
+</div>
+
+
+<div class="footer-column">
+
+<h3>
+    Follow Us
+</h3>
+
+
+<div class="social-links">
+
+<a href="#">
+    <i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="#">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="#">
+    <i class="fab fa-youtube"></i>
+</a>
+
+<a href="#">
+    <i class="fab fa-x-twitter"></i>
+</a>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<div class="footer-bottom">
+
+<p>
+    © <span id="year"></span>
+    Manus Dei Secondary School.
+    All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+
+<!-- =====================================================
+     IMAGE MODAL
+===================================================== -->
+
+<div class="modal"
+id="imageModal">
+
+<div class="modal-content">
+
+<button
+class="modal-close"
+id="modalClose">
+
+<i class="fas fa-xmark"></i>
+
+</button>
+
+<img
+id="modalImage"
+src=""
+alt="Facility">
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+     BACK TO TOP
+===================================================== -->
+
+<button
+class="back-to-top"
+id="backToTop">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+const header =
+document.getElementById("header");
+
+const menuToggle =
+document.getElementById("menuToggle");
+
+const navMenu =
+document.getElementById("navMenu");
+
+
+menuToggle.addEventListener("click", () => {
+
+    navMenu.classList.toggle("open");
+
+    const icon =
+    menuToggle.querySelector("i");
+
+    if (navMenu.classList.contains("open")) {
+
+        icon.classList.remove("fa-bars");
+
+        icon.classList.add("fa-xmark");
+
+    } else {
+
+        icon.classList.remove("fa-xmark");
+
+        icon.classList.add("fa-bars");
+
+    }
+
+});
+
+
+/* Close mobile menu */
+
+document.querySelectorAll(".nav-link")
+.forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navMenu.classList.remove("open");
+
+        const icon =
+        menuToggle.querySelector("i");
+
+        icon.classList.remove("fa-xmark");
+
+        icon.classList.add("fa-bars");
+
+    });
+
+});
+
+
+/* =====================================================
+   NAVBAR SCROLL
+===================================================== */
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 50) {
+
+        header.classList.add("scrolled");
+
+    } else {
+
+        header.classList.remove("scrolled");
+
+    }
+
+});
+
+
+/* =====================================================
+   ACTIVE NAVIGATION
+===================================================== */
+
+const sections =
+document.querySelectorAll("section[id]");
+
+const navLinks =
+document.querySelectorAll(".nav-link");
+
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop =
+        section.offsetTop - 150;
+
+        const sectionHeight =
+        section.offsetHeight;
+
+        if (
+            window.scrollY >= sectionTop &&
+            window.scrollY < sectionTop + sectionHeight
+        ) {
+
+            current =
+            section.getAttribute("id");
+
+        }
+
+    });
+
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (
+            link.getAttribute("href") === "#" + current
+        ) {
+
+            link.classList.add("active");
+
+        }
+
+    });
+
+});
+
+
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+const revealElements =
+document.querySelectorAll(".reveal");
+
+
+const revealObserver =
+new IntersectionObserver(
+
+    entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("active");
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold: 0.15
+    }
+
+);
+
+
+revealElements.forEach(element => {
+
+    revealObserver.observe(element);
+
+});
+
+
+/* =====================================================
+   COUNTERS
+===================================================== */
+
+const counters =
+document.querySelectorAll(".counter");
+
+let counterStarted = false;
+
+
+function startCounters() {
+
+    if (counterStarted) return;
+
+    counterStarted = true;
+
+
+    counters.forEach(counter => {
+
+        const target =
+        Number(counter.dataset.target);
+
+        let current = 0;
+
+        const increment =
+        Math.max(1, Math.ceil(target / 80));
+
+
+        function updateCounter() {
+
+            current += increment;
+
+
+            if (current >= target) {
+
+                counter.textContent =
+                target + "+";
+
+                return;
+
+            }
+
+
+            counter.textContent =
+            current;
+
+
+            requestAnimationFrame(
+                updateCounter
+            );
+
+        }
+
+
+        updateCounter();
+
+    });
+
+}
+
+
+const statistics =
+document.querySelector(".statistics");
+
+
+const statisticsObserver =
+new IntersectionObserver(
+
+    entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                startCounters();
+
+            }
+
+        });
+
+    },
+
+    {
+        threshold: 0.3
+    }
+
+);
+
+
+statisticsObserver.observe(statistics);
+
+
+/* =====================================================
+   IMAGE LIGHTBOX
+===================================================== */
+
+const facilities =
+document.querySelectorAll(".facility");
+
+const modal =
+document.getElementById("imageModal");
+
+const modalImage =
+document.getElementById("modalImage");
+
+const modalClose =
+document.getElementById("modalClose");
+
+
+facilities.forEach(facility => {
+
+    facility.addEventListener("click", () => {
+
+        const image =
+        facility.dataset.image;
+
+        modalImage.src = image;
+
+        modal.classList.add("show");
+
+    });
+
+});
+
+
+modalClose.addEventListener("click", () => {
+
+    modal.classList.remove("show");
+
+});
+
+
+modal.addEventListener("click", event => {
+
+    if (event.target === modal) {
+
+        modal.classList.remove("show");
+
+    }
+
+});
+
+
+/* =====================================================
+   TESTIMONIALS
+===================================================== */
+
+const testimonials = [
+
+    {
+        text:
+        "Manus Dei Secondary School provides an environment where students can grow academically and personally.",
+
+        name:
+        "Student"
+    },
+
+    {
+        text:
+        "The school encourages discipline, teamwork and academic excellence among students.",
+
+        name:
+        "Parent"
+    },
+
+    {
+        text:
+        "Students are given opportunities to develop leadership and practical skills for their future.",
+
+        name:
+        "Former Student"
+    }
+
+];
+
+
+let testimonialIndex = 0;
+
+
+const testimonialText =
+document.getElementById("testimonialText");
+
+const testimonialName =
+document.getElementById("testimonialName");
+
+
+function showTestimonial(index) {
+
+    testimonialText.textContent =
+    testimonials[index].text;
+
+    testimonialName.textContent =
+    testimonials[index].name;
+
+}
+
+
+document.getElementById("nextTestimonial")
+.addEventListener("click", () => {
+
+    testimonialIndex++;
+
+    if (
+        testimonialIndex >= testimonials.length
+    ) {
+
+        testimonialIndex = 0;
+
+    }
+
+    showTestimonial(testimonialIndex);
+
+});
+
+
+document.getElementById("prevTestimonial")
+.addEventListener("click", () => {
+
+    testimonialIndex--;
+
+    if (testimonialIndex < 0) {
+
+        testimonialIndex =
+        testimonials.length - 1;
+
+    }
+
+    showTestimonial(testimonialIndex);
+
+});
+
+
+/* Automatic testimonial */
+
+setInterval(() => {
+
+    testimonialIndex++;
+
+    if (
+        testimonialIndex >= testimonials.length
+    ) {
+
+        testimonialIndex = 0;
+
+    }
+
+    showTestimonial(testimonialIndex);
+
+}, 5000);
+
+
+/* =====================================================
+   ADMISSION FORM
+===================================================== */
+
+const admissionForm =
+document.getElementById("admissionForm");
+
+
+admissionForm.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+
+    const studentName =
+    document.getElementById("studentName").value.trim();
+
+    const parentName =
+    document.getElementById("parentName").value.trim();
+
+    const phone =
+    document.getElementById("phone").value.trim();
+
+    const email =
+    document.getElementById("email").value.trim();
+
+
+    if (
+        !studentName ||
+        !parentName ||
+        !phone ||
+        !email
+    ) {
+
+        alert(
+            "Please fill in all required fields."
+        );
+
+        return;
+
+    }
+
+
+    alert(
+        "Thank you! Your admission enquiry has been submitted."
+    );
+
+
+    admissionForm.reset();
+
+});
+
+
+/* =====================================================
+   CONTACT FORM
+===================================================== */
+
+const contactForm =
+document.getElementById("contactForm");
+
+
+contactForm.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+
+    alert(
+        "Thank you for contacting Manus Dei Secondary School. Your message has been received."
+    );
+
+
+    contactForm.reset();
+
+});
+
+
+/* =====================================================
+   BACK TO TOP
+===================================================== */
+
+const backToTop =
+document.getElementById("backToTop");
+
+
+window.addEventListener("scroll", () => {
+
+    if (window.scrollY > 500) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+});
+
+
+backToTop.addEventListener("click", () => {
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+});
+
+
+/* =====================================================
+   CURRENT YEAR
+===================================================== */
+
+document.getElementById("year")
+.textContent =
+new Date().getFullYear();
+
+
+/* =====================================================
+   ESCAPE KEY CLOSE MODAL
+===================================================== */
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+
+        modal.classList.remove("show");
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
